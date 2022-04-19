@@ -1,2 +1,2 @@
 La Programación Orientada a Objetos es un paradigma de la programación, en la que el código se estructura en cierto tipo de unidades llamadas clases y objetos. Se deja de lado la programación secuencial (cumple un proceso y orden), por una programación que se especializa en dar solución a las problematicas en espacios especializados para esta misma. 
-![Poo](<a href="https://ibb.co/KwN0M8T"><img src="https://i.ibb.co/SrQshZF/POO2021.png" alt="POO2021" border="0" /></a>)
+![POO](https://i.postimg.cc/9MTSHtQd/POO2021.png)
